@@ -26,6 +26,8 @@
 ├── css/style.css  layout, typography and animations
 ├── js/main.js     navigation, gallery, popup and the order form
 ├── uploads/       logo, favicons and example invitations
+├── robots.txt     crawler rules and the sitemap location
+├── sitemap.xml    the page list for search engines
 └── CNAME          custom domain for GitHub Pages
 ```
 
