@@ -712,41 +712,44 @@
 
               <div class="form-row">
                 <div class="form-group">
-                  <label class="form-label">Ime i Prezime *</label>
+                  <label class="form-label" for="f-ime">Ime i Prezime *</label>
                   <input
                     class="form-input"
                     type="text"
                     placeholder="Marko Marković"
                     id="f-ime"
+                    autocomplete="name"
                     required
                   />
                 </div>
                 <div class="form-group">
-                  <label class="form-label">Kontakt Telefon *</label>
+                  <label class="form-label" for="f-tel">Kontakt Telefon *</label>
                   <input
                     class="form-input"
                     type="tel"
                     placeholder="+381 60 123 4567"
                     id="f-tel"
+                    autocomplete="tel"
                     required
                   />
                 </div>
               </div>
 
               <div class="form-group">
-                <label class="form-label">Email adresa *</label>
+                <label class="form-label" for="f-email">Email adresa *</label>
                 <input
                   class="form-input"
                   type="email"
                   placeholder="markomarkovic@gmail.com"
                   id="f-email"
+                  autocomplete="email"
                   required
                 />
               </div>
 
               <div class="form-row">
                 <div class="form-group">
-                  <label class="form-label">Tip pozivnice *</label>
+                  <label class="form-label" for="f-tip">Tip pozivnice *</label>
                   <select class="form-select" id="f-tip">
                     <option value="">— Izaberite —</option>
                     <option>Venčanje</option>
@@ -760,7 +763,7 @@
                   </select>
                 </div>
                 <div class="form-group">
-                  <label class="form-label">Paket *</label>
+                  <label class="form-label" for="f-paket">Paket *</label>
                   <select class="form-select" id="f-paket">
                     <option value="">— Izaberite —</option>
                     <option value="Osnovni paket">Basic — 1.500 RSD</option>
@@ -773,11 +776,11 @@
 
               <div class="form-row">
                 <div class="form-group">
-                  <label class="form-label">Datum i vreme proslave *</label>
+                  <label class="form-label" for="f-datum">Datum i vreme proslave *</label>
                   <input class="form-input" type="datetime-local" id="f-datum" required />
                 </div>
                 <div class="form-group">
-                  <label class="form-label">Lokacija</label>
+                  <label class="form-label" for="f-lok">Lokacija</label>
                   <input
                     class="form-input"
                     type="text"
@@ -788,7 +791,7 @@
               </div>
 
               <div class="form-group">
-                <label class="form-label">Ime(na) na pozivnici *</label>
+                <label class="form-label" for="f-imena">Ime(na) na pozivnici *</label>
                 <input
                   class="form-input"
                   type="text"
@@ -799,7 +802,7 @@
               </div>
 
               <div class="form-group">
-                <label class="form-label">Napomena / dodatni detalji</label>
+                <label class="form-label" for="f-napomena">Napomena / dodatni detalji</label>
                 <textarea
                   class="form-textarea"
                   placeholder="Željeni stil, boje, posebni zahtevi, tekst za pozivnicu..."
