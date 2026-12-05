@@ -530,6 +530,24 @@ nav.scrolled {
   object-fit: cover;
 }
 
+.aimg img.aimg-cover {
+  border-radius: 10px;
+}
+
+.aimg img.aimg-logo {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  opacity: 0.6;
+}
+
+.form-logo {
+  width: 300px;
+  height: 150px;
+  object-fit: contain;
+  margin: 0 auto 16px;
+}
+
 .aimg-ph {
   width: 100%;
   height: 100%;
