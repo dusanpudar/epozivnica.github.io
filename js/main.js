@@ -68,6 +68,11 @@ function submitForm() {
     return;
   }
 
+  if (!document.getElementById("f-email").checkValidity()) {
+    alert("Molimo unesite ispravnu email adresu.");
+    return;
+  }
+
   const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwSrFqKlpmDo0nOiiU0LIVqdHmjzBJAzKzp-314yxmD67QbBA4WUoL3I4p9o65OVlHz/exec";
 
   const payload = {
