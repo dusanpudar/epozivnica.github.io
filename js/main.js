@@ -2,13 +2,25 @@
    e_pozivnica.rs — Glavni JavaScript
    ═══════════════════════════════════════════════ */
 
+// ── MOBILNI MENI ──
+const navInner = document.querySelector(".nav-inner");
+const burger = document.querySelector(".hamburger");
+
+function setMenu(open) {
+  navInner.classList.toggle("menu-open", open);
+  burger.setAttribute("aria-expanded", open);
+  burger.setAttribute("aria-label", open ? "Zatvori meni" : "Otvori meni");
+}
+
+burger.addEventListener("click", () => setMenu(!navInner.classList.contains("menu-open")));
+
 // ── SMOOTH SCROLL BEZ # U URL-U ──
 // Intercept sve href="#section" linkove — skroluj bez dodavanja # u URL
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll('a[href^="#"]').forEach((link) => {
     link.addEventListener("click", (e) => {
       // Zatvori mobilni meni ako je otvoren
-      document.querySelector('.nav-inner')?.classList.remove('menu-open');
+      setMenu(false);
 
       const target = link.getAttribute("href");
       if (target === "#") {

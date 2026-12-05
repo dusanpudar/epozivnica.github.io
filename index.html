@@ -49,7 +49,7 @@
           <img src="uploads/logo.png" alt="" />
           <span class="nav-brand">epozivnicaorg</span>
         </a>
-        <ul class="nav-links">
+        <ul class="nav-links" id="navLinks">
           <li><a href="#usluge">Usluge</a></li>
           <li><a href="#kako">Kako funkcioniše</a></li>
           <li><a href="#galerija">Galerija</a></li>
@@ -59,14 +59,12 @@
         <a href="#narudzba" class="nav-cta">Naruči →</a>
         <button
           class="hamburger"
+          type="button"
           aria-label="Otvori meni"
-          onclick="
-            var inner = document.querySelector('.nav-inner');
-            var isOpen = inner.classList.toggle('menu-open');
-            this.setAttribute('aria-label', isOpen ? 'Zatvori meni' : 'Otvori meni');
-          "
+          aria-expanded="false"
+          aria-controls="navLinks"
         >
-          <svg width="22" height="16" viewBox="0 0 22 16" fill="none">
+          <svg width="22" height="16" viewBox="0 0 22 16" fill="none" aria-hidden="true">
             <rect width="22" height="2" rx="1" fill="#1A1714" />
             <rect y="7" width="22" height="2" rx="1" fill="#1A1714" />
             <rect y="14" width="22" height="2" rx="1" fill="#1A1714" />
