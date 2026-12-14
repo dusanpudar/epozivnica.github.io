@@ -1,38 +1,92 @@
-<a href="https://epozivnica.org/"><img src=".github/assets/header.svg" width="100%" alt="epozivnica.org: digital invitations for weddings, christenings and birthdays. HTML, CSS, JavaScript, Google Apps Script, GitHub Pages. Live."></a>
+<div align="center">
 
-<p>
-  <a href="https://epozivnica.org/"><img alt="Live site" src="https://img.shields.io/badge/live-epozivnica.org-c5f467?style=for-the-badge&labelColor=17191c"></a>
-  <img alt="Hosted on GitHub Pages" src="https://img.shields.io/badge/hosted%20on-github%20pages-c5f467?style=for-the-badge&logo=github&logoColor=c5f467&labelColor=17191c">
-  <a href="https://pudar.me/"><img alt="Built by Dušan Pudar" src="https://img.shields.io/badge/built%20by-pudar.me-c5f467?style=for-the-badge&labelColor=17191c"></a>
-</p>
+<img src=".github/assets/header.svg" width="880" alt="epozivnica.org: digital invitations for weddings, christenings, and birthdays">
 
-<a href="https://epozivnica.org/"><img src=".github/assets/home.png" width="100%" alt="The epozivnica.org home page: a wedding invitation next to the headline"></a>
+# epozivnica.org
 
-### `$ cat features.md`
+**Digital invitations for weddings, christenings, and birthdays.**
 
-```diff
-+ Invitations for every occasion: weddings, christenings, birthdays and more
-+ Example gallery, a step-by-step "how it works" and transparent pricing
-+ Order form: occasion, package, names, date, location, contact and notes
-+ Orders go to a Google Apps Script web app, which sends an email notification
-+ Fast, dependency-free front end: plain HTML, CSS and JavaScript
+A fast, dependency-free static web application for browsing invitation examples, viewing transparent packages, and submitting custom invitation orders directly via Google Apps Script.
+
+![Hosted on GitHub Pages](https://img.shields.io/badge/hosted%20on-GitHub%20Pages-C5F467?labelColor=17191C&logo=github)
+![Runtime dependencies: 0](https://img.shields.io/badge/runtime%20dependencies-0-C5F467?labelColor=17191C)
+
+[Live Site](https://epozivnica.org/) · [Portfolio](https://pudar.me)
+
+</div>
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Previews](#previews)
+- [Getting Started](#getting-started)
+- [Project Structure](#project-structure)
+- [License & Credits](#license--credits)
+
+## Overview
+
+`epozivnica.org` is the production website for personalized digital event invitations delivered within 24 hours. Visitors can inspect live invitation styles, follow the step-by-step ordering flow, and submit event details without leaving the page.
+
+## Features
+
+- **Invitation showcase:** Interactive gallery of wedding, christening, and birthday examples (`uploads/`).
+- **Clear ordering flow:** Step-by-step process overview and transparent package pricing.
+- **Order submission:** Structured form capturing occasion, package, names, date, location, contact details, and notes, handled by a Google Apps Script email webhook.
+- **Zero-dependency frontend:** Built with plain HTML, CSS, and Vanilla JavaScript and served via GitHub Pages with a custom domain (`CNAME`).
+
+## Tech Stack
+
+- **Frontend:** HTML5, CSS3 (`css/style.css`), Vanilla JavaScript (`js/main.js`)
+- **Backend Integration:** Google Apps Script (order email notifications)
+- **Hosting & SEO:** GitHub Pages (`CNAME`), `robots.txt`, `sitemap.xml`
+
+## Previews
+
+<div align="center">
+  <img src=".github/assets/home.png" width="900" alt="epozivnica.org home page showing a wedding invitation preview next to the headline">
+</div>
+
+## Getting Started
+
+### Prerequisites
+
+- Any static HTTP server or modern web browser
+
+### Installation
+
+```bash
+git clone https://github.com/dusanpudar/epozivnica.github.io.git
+cd epozivnica.github.io
 ```
 
-### `$ tree`
+### Usage
 
+Open `index.html` through a local static server. Every push to `main` is automatically published by GitHub Pages to [epozivnica.org](https://epozivnica.org/).
+
+## Project Structure
+
+```text
+epozivnica.github.io/
+├── css/
+│   └── style.css           Layout, typography, and animations
+├── js/
+│   └── main.js             Navigation, gallery, modal, and order form
+├── uploads/                Logos, favicons, and invitation previews
+├── CNAME                   Custom domain configuration for GitHub Pages
+├── index.html              Main landing page
+├── robots.txt              Crawler rules and sitemap reference
+├── sitemap.xml             Search engine URL index
+└── README.md
 ```
-.
-├── index.html     every section of the site
-├── css/style.css  layout, typography and animations
-├── js/main.js     navigation, gallery, popup and the order form
-├── uploads/       logo, favicons and example invitations
-├── robots.txt     crawler rules and the sitemap location
-├── sitemap.xml    the page list for search engines
-└── CNAME          custom domain for GitHub Pages
-```
 
-### `$ deploy`
+## License & Credits
 
-Every push to `main` is published by GitHub Pages at [epozivnica.org](https://epozivnica.org/).
+© [Dušan Pudar](https://pudar.me). All rights reserved.
 
-<sub>Built and maintained by <a href="https://pudar.me/">Dušan Pudar</a>, Web / Frontend Developer from Belgrade.</sub>
+---
+
+Built with care.
