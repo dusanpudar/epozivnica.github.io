@@ -8,8 +8,8 @@
 
 A fast, dependency-free static web application for browsing invitation examples, viewing transparent packages, and submitting custom invitation orders directly via Google Apps Script.
 
-![Hosted on GitHub Pages](https://img.shields.io/badge/hosted%20on-GitHub%20Pages-C5F467?labelColor=17191C&logo=github)
-![Runtime dependencies: 0](https://img.shields.io/badge/runtime%20dependencies-0-C5F467?labelColor=17191C)
+![Hosted on GitHub Pages](https://img.shields.io/badge/hosted%20on-GitHub%20Pages-c5f467?labelColor=17191c&logo=github&style=flat-square)
+![Runtime dependencies: 0](https://img.shields.io/badge/runtime%20dependencies-0-c5f467?labelColor=17191c&style=flat-square)
 
 [Live Site](https://epozivnica.org/) · [Portfolio](https://pudar.me)
 
